@@ -1,0 +1,1 @@
+{"name":"iir_dc","file_lists":[{"name":"top_gate.v","path":"C:\\Users\\huazh\\Desktop\\fpga_mid\\top_gate.v","type":"verilog"},{"name":"iir_dc_cons.xml","path":"C:\\Users\\huazh\\Desktop\\fpga_mid\\iir_dc\\iir_dc_cons.xml","type":"constraint"}],"target_device":"FDP3P7","settings":{"route":{"mode":"Direct Search"},"place":{"mode":"Timing Driven"}}}

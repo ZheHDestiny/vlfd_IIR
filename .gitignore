@@ -1,0 +1,45 @@
+﻿# Local environments and OS files
+.venv/
+**/.venv/
+.DS_Store
+desktop.ini
+
+# Build products and tool caches
+**/build/
+**/build-mingw/
+**/xsim.dir/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+*.log
+*.jou
+*.pb
+*.history
+*.wdb
+*.vcd
+*.bit
+*.rbt
+*.edf
+*.rpt
+*.a
+*.dll
+*.exe
+*.obj
+*.o
+
+# Generated media and traces
+*.wav
+*_trace.csv
+trace_*.csv
+
+# Generated/project-specific reports and archives that may contain personal data
+fpga_pre/
+doc/report.md
+doc/report_en.md
+doc/lecture.md
+doc/report.pdf
+doc/report_en.pdf
+
+# name display
+**/name_display/
+**/name_display_*/

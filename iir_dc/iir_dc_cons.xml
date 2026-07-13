@@ -1,0 +1,37 @@
+<design name="top">
+  <port name="audio_in[0]" position="P151"/>
+<port name="audio_in[1]" position="P148"/>
+<port name="audio_in[2]" position="P150"/>
+<port name="audio_in[3]" position="P152"/>
+<port name="audio_in[4]" position="P160"/>
+<port name="audio_in[5]" position="P161"/>
+<port name="audio_in[6]" position="P162"/>
+<port name="audio_in[7]" position="P163"/>
+<port name="audio_in[8]" position="P164"/>
+<port name="audio_in[9]" position="P165"/>
+<port name="audio_in[10]" position="P166"/>
+<port name="audio_in[11]" position="P169"/>
+<port name="audio_in[12]" position="P173"/>
+<port name="audio_in[13]" position="P174"/>
+<port name="audio_in[14]" position="P175"/>
+<port name="audio_in[15]" position="P191"/>
+<port name="audio_out[0]" position="P7"/>
+<port name="audio_out[1]" position="P6"/>
+<port name="audio_out[2]" position="P5"/>
+<port name="audio_out[3]" position="P4"/>
+<port name="audio_out[4]" position="P9"/>
+<port name="audio_out[5]" position="P8"/>
+<port name="audio_out[6]" position="P16"/>
+<port name="audio_out[7]" position="P15"/>
+<port name="audio_out[8]" position="P11"/>
+<port name="audio_out[9]" position="P10"/>
+<port name="audio_out[10]" position="P20"/>
+<port name="audio_out[11]" position="P18"/>
+<port name="audio_out[12]" position="P17"/>
+<port name="audio_out[13]" position="P22"/>
+<port name="audio_out[14]" position="P21"/>
+<port name="audio_out[15]" position="P23"/>
+<port name="clk" position="P77"/>
+<port name="rst" position="P120"/>
+<port name="sample_en" position="P116"/>
+    </design>
